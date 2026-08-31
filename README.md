@@ -1,4 +1,4 @@
-# 🌐 Network Packet Sniffer/Analyzer (Python)
+# 🌐 Network Packet Sniffer
 A network packet sniffer built in Python as part of **Task 05** of the **Prodigy InfoTech Cybersecurity Internship**.
 
 > **Disclaimer:** This project was created for educational purposes to understand network protocols and packet analysis in Python. It is intended to be used only on networks you own or have explicit permission to monitor.
@@ -50,5 +50,7 @@ Working on this project helped me understand:
 
 ## 👨‍💻 Author
 **Mohau Klas Phiandi**
-BSc Mathematical Sciences (Computer Science) Graduate | Cybersecurity Enthusiast
+
+BSc Mathematical Sciences (Computer Science) Graduate | Cybersecurity Enthusiast.
+
 GitHub: **Phiandi**
